@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go run *)",
+      "Bash(curl -s -w \"\\\\n%{http_code}\" --max-time 5 http://localhost:8080/health)",
+      "Bash(echo \"PID=$!\")",
+      "Bash(curl -s --max-time 10 \"http://localhost:8080/api/v1/videos/16\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d,indent=2,ensure_ascii=False\\)\\)\")",
+      "Bash(curl -s --max-time 10 \"http://localhost:8080/api/v1/feed?page=0&pageSize=5&imageInterval=3\")",
+      "Bash(curl -s --max-time 10 \"http://localhost:8080/api/v1/search?keyword=川菜&page=0&pageSize=20\")",
+      "Bash(curl -s --max-time 10 \"http://localhost:8080/api/v1/search?keyword=%E5%B7%9D%E8%8F%9C&page=0&pageSize=20\")",
+      "Bash(curl -s --max-time 10 \"http://localhost:8080/api/v1/search?keyword=%E7%BE%8E%E9%A3%9F&page=0&pageSize=20\")",
+      "Bash(curl -s --max-time 10 \"http://localhost:8080/api/v1/recommend/popular\")",
+      "Bash(curl -s --max-time 10 \"http://localhost:8080/api/v1/recommend/16\")",
+      "Bash(curl -s --max-time 10 \"http://localhost:8080/api/v1/imagecards\")",
+      "Bash(curl -s --max-time 10 \"http://localhost:8080/api/v1/videos/9999\")"
+    ]
+  }
+}
