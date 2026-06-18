@@ -49,7 +49,7 @@ func main() {
 
 	// 5. Start server
 	addr := fmt.Sprintf(":%s", cfg.ServerPort)
-	log.Printf("🚀 Go Video Server starting on %s", addr)
+	log.Printf("Go Video Server starting on %s", addr)
 	if err := r.Run(addr); err != nil {
 		log.Fatalf("Failed to start server: %v", err)
 	}
